@@ -6,17 +6,6 @@ const spotName = params.get("spot");
 let answeredSpots =
     JSON.parse(localStorage.getItem("answeredSpots")) || [];
 
-// この地点をすでに回答しているか確認
-if (answeredSpots.includes(spotName)) {
-    document.querySelector(".quiz-container").style.display = "none";
-    const scoreScreen = document.getElementById("scoreScreen");
-    scoreScreen.classList.remove("hidden");
-    document.getElementById("scoreText").textContent =
-        `${spotName}のクイズはすでに回答済みです。`;
-} else {
-    startQuiz();
-}
-
 //jsonからの読み込み
 let landmarkPoints = {};
 let quizData = {};
@@ -28,16 +17,38 @@ Promise.all([
    .then(r=>r.json())
 ])
 .then(([points,quiz]) => {
-
  landmarkPoints = points;
  quizData = quiz;
-
  startQuiz();
+});
 
+//json用追加コード
+Promise.all([
+ fetch("data/landmark-points.json")
+ .then(r=>r.json()),
+ fetch("data/quiz-data.json")
+ .then(r=>r.json())
+])
+.then(([points,quiz]) => {
+ landmarkPoints = points;
+ quizData = quiz;
+ if (answeredSpots.includes(spotName)) {
+  document.querySelector(".quiz-container").style.display = "none";
+  const scoreScreen =
+   document.getElementById("scoreScreen");
+  scoreScreen.classList.remove("hidden");
+  document.getElementById("scoreText").textContent =
+   `${spotName}のクイズはすでに回答済みです。`;
+ } else {
+  startQuiz();
+ }
 });
 
 // クイズ
 function startQuiz() {
+    console.log("spotName=",spotName);
+    console.log("quizData=",quizData);
+    console.log("quiz=",quizData[spotName]);
   document.getElementById("title").textContent =
     spotName + " クイズ";
 
