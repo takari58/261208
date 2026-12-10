@@ -12,7 +12,7 @@
       "lng": 139.34488,
       "radius":50,
       "unlockPoint":480,
-      "image":"image/メンチカツ.jpg"
+      "image":"menchi.jpg"
     },
     {
       "name": "いっぷく",
@@ -20,7 +20,7 @@
       "lng": 139.3407439626735,
       "radius": 50,
       "unlockPoint":960,
-      "image":"image/いっぷく.jpg"
+      "image":"ippuku.jpg"
     },
     {
       "name": "文化洋食ino",
@@ -28,7 +28,7 @@
       "lng": 139.33428189358867 ,
       "radius": 50,
       "unlockPoint":1440,
-      "image":"image/ino.jpg"
+      "image":"ino.jpg"
     },
     {
       "name": "やすけカレー",
@@ -36,7 +36,7 @@
       "lng": 139.33615892651278 ,
       "radius": 50,
       "unlockPoint":1920,
-      "image":"image/やすけ.jpg"
+      "image":"yasuke.jpg"
     },
     {
       "name": "お食事処 蒲城",
@@ -52,7 +52,7 @@
       "lng": 139.3243217255289,
       "radius": 50,
       "unlockPoint":3360,
-      "image":"image/煉瓦屋.png"
+      "image":"rengaya.png"
     },
     {
       "name": "パーラーやお屋",
