@@ -4,35 +4,35 @@
         "lat": 37.954824724542696,   
         "lng": 139.326001834219947,  
         "radius": 50,                
-        "image":"image/城.png"         
+        "image":"castle.png"         
     },
     {
         "name": "清水園",
         "lat": 37.943791,
         "lng": 139.328785,
         "radius": 50,
-        "image":"image/清水園.jpg"
+        "image":"shimizuen.jpg"
     },
     {
         "name": "蔵春閣",
         "lat": 37.94389807273562,
         "lng": 139.3317142467578,
         "radius": 20,
-        "image":"image/蔵春閣.png"
+        "image":"zousyunkaku.png"
     },
     {
         "name": "東公園のSL",
         "lat": 37.94371455113034,
         "lng": 139.33219327519282,
         "radius": 20,
-        "image":"image/SL.jpg"
+        "image":"sl.jpg"
     },
     {
         "name": "諏訪神社",
         "lat": 37.944214,
         "lng": 139.332004,
         "radius": 20,
-        "image":"image/諏訪神社.jpg"
+        "image":"suwa.jpg"
     },
     {
         "name": "新発田市役所",
@@ -46,14 +46,14 @@
         "lat": 37.94436989072327,
         "lng": 139.33066511399528,
         "radius": 30,
-        "image":"image/王紋.jpg"
+        "image":"oumon.jpg"
     },
     {
         "name": "五十公野公園",
         "lat": 37.939869,
         "lng": 139.356680,
         "radius": 50,
-        "image":"image/五十公野公園.jpg"
+        "image":"ijimino.png"
     },
     {
         "name": "五十公野森林館",
@@ -67,7 +67,7 @@
         "lat": 37.950246,
         "lng": 139.338618,
         "radius": 45,
-        "image":"image/カルチャー.jpg"
+        "image":"culture.jpg"
     },
     {
         "name": "新発田駅",
@@ -81,28 +81,28 @@
         "lat": 37.953545,
         "lng": 139.3549475,
         "radius": 50,
-        "image":"image/あやめの湯.jpg"
+        "image":"ayamenoyu.jpg"
     },
     {
         "name": "イクネスしばた",
         "lat": 37.944357,
         "lng": 139.333388,
         "radius": 30,
-        "image":"image/イクネス.jpg"
+        "image":"ikunesu.jpg"
     },
     {
         "name": "市民文化会館",
         "lat": 37.951722,
         "lng":139.326564,
         "radius": 30,
-        "image":"image/文化会館.jpg"
+        "image":"civic-hall.jpg"
     },
     {
         "name": "新発田歴史図書館",
         "lat": 37.951279909157336,
         "lng": 139.32774756292181,
         "radius": 30,
-        "image":"image/歴史図書館.jpg"
+        "image":"history-library.jpg"
     },
     {
         "name": "旧新発田市役所",
@@ -123,13 +123,13 @@
         "lat": 37.960376479226,
         "lng": 139.35429135822383,
         "radius": 30,
-        "image":"image/菊水.jpg"
+        "image":"kikusui.jpg"
     },
     {
       "name": "ボン・タケダ",
       "lat": 37.94039, 
       "lng": 139.33600,
       "radius": 50,
-      "image":"image/タケダ.jpg"
+      "image":"bontakeda.jpg"
     }
 ]
