@@ -39,29 +39,34 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     attribution: '&copy; OpenStreetMap contributors'
 }).addTo(map);
 
-//配列で指定したランドマークにマーカー表示
-spots.forEach(spot => {
-    //マーカークリック時にランドマーク名称とイメージ画像表示
-    const popupContent = `
-        <div style="text-align:center;">
-            <h3>${spot.name}</h3>
-            <img
-                src="${spot.image}"
-                class="spot-image"
-                alt><br>
-        </div>
-    `;
-    L.marker([spot.lat, spot.lng]).addTo(map)
-        .bindPopup(popupContent);
-
-    //クイズ出題可能範囲の円
-    L.circle([spot.lat, spot.lng], {
-        radius: spot.radius,
-        color: 'blue',
-        fillOpacity: 0.2
-    }).addTo(map);
-});
-
+//json用追加コード
+function initializeMap() {
+ spots.forEach(spot => {
+  const popupContent = `
+  <div style="text-align:center;">
+   <h3>${spot.name}</h3>
+   <img
+    src="${spot.image}"
+    class="spot-image"
+    alt><br>
+  </div>
+  `;
+  L.marker(
+   [spot.lat, spot.lng]
+  )
+  .addTo(map)
+  .bindPopup(popupContent);
+  L.circle(
+   [spot.lat, spot.lng],
+   {
+    radius: spot.radius,
+    color: "blue",
+    fillOpacity: 0.2
+   }
+  ).addTo(map);
+ });
+ updateRareSpots();
+}
 
 // 激レアランドマークの解放・表示
 function updateRareSpots() {
