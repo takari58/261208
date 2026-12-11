@@ -1,6 +1,6 @@
 // 現在地用アイコン
 const userIcon = L.icon({
-    iconUrl: "current-pin.png",
+    iconUrl: "quiz-current-pin.png",
     iconSize: [40, 40],
     iconAnchor: [20, 40],
     popupAnchor: [0, -40]
